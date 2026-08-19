@@ -1,0 +1,50 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id        String   @id @default(cuid())
+  githubId  String   @unique
+  username  String
+  email     String?
+  createdAt DateTime @default(now())
+
+  profile   VoiceProfile?
+  posts     Post[]
+}
+
+model VoiceProfile {
+  id              String   @id @default(cuid())
+  userId          String   @unique
+  user            User     @relation(fields: [userId], references: [id])
+
+  project_name    String?
+  project_desc    String?
+  target_audience String?
+  tone            String?
+  favorite_posts  String?
+  goal            String?
+  avoid           String?
+  github_username String?
+
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+}
+
+model Post {
+  id          String   @id @default(cuid())
+  userId      String
+  user        User     @relation(fields: [userId], references: [id])
+
+  content     String
+  platform    String
+  type        String
+  used        Boolean  @default(false)
+
+  createdAt   DateTime @default(now())
+}
