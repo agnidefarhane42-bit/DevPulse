@@ -1,0 +1,153 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "features": "Fonctionnalités",
+    "dashboard": "Dashboard",
+    "login": "Connexion",
+    "getStarted": "Commencer"
+  },
+  "hero": {
+    "badge": "Propulsé par l'IA Mistral",
+    "title1": "Ton GitHub.",
+    "title2": "Du contenu social.",
+    "title3": "Chaque jour.",
+    "subtitle": "Connecte ton GitHub, entraîne l'IA avec ton style, et reçois chaque matin des posts prêts à publier — basés sur ce que tu construis vraiment.",
+    "cta": "Commence gratuitement",
+    "ctaSecondary": "Voir la démo"
+  },
+  "howItWorks": {
+    "title": "Comment ça marche",
+    "subtitle": "De ton code à du contenu viral en 3 étapes simples.",
+    "step1": {
+      "title": "Connecte GitHub",
+      "desc": "L'agent lit tes commits, PRs, issues et repos pour comprendre ce que tu construis."
+    },
+    "step2": {
+      "title": "Entraîne ta voix",
+      "desc": "Réponds à quelques questions. L'IA apprend ton ton, ton style, et ce que tu veux dire."
+    },
+    "step3": {
+      "title": "Publie chaque jour",
+      "desc": "Reçois 3 à 5 posts prêts à publier chaque matin sur LinkedIn, Twitter ou dev.to."
+    }
+  },
+  "features": {
+    "title": "Pourquoi DevPulse ?",
+    "subtitle": "Conçu pour les développeurs qui veulent construire en public sans perdre 3 heures par jour.",
+    "f1": {
+      "title": "Lecture GitHub",
+      "desc": "Analyse automatique de tes commits, PRs, issues et activité récente."
+    },
+    "f2": {
+      "title": "IA qui apprend ton style",
+      "desc": "L'agent se calibre sur TON ton — pas de contenu générique ou robotique."
+    },
+    "f3": {
+      "title": "Posts quotidiens",
+      "desc": "3-5 posts variés chaque matin : build in public, technique, engagement, opinion."
+    },
+    "f4": {
+      "title": "Multi-plateforme",
+      "desc": "LinkedIn, Twitter/X, dev.to — un seul outil pour tous tes réseaux."
+    },
+    "f5": {
+      "title": "Analytics",
+      "desc": "Suis tes performances : quel type de contenu marche le mieux pour toi."
+    },
+    "f6": {
+      "title": "Open Source",
+      "desc": "Ton contenu, tes données. Pas de lock-in, pas de surprise."
+    }
+  },
+  "testimonials": {
+    "title": "Les builders nous font confiance",
+    "subtitle": "Rejoins des développeurs qui ont arrêté de stresser pour leur contenu.",
+    "t1": {
+      "name": "Amina K.",
+      "role": "Solo Founder",
+      "text": "Je passais 2h chaque soir à rédiger des posts. Maintenant je les reçois le matin avec mon café. DevPulse a changé ma routine."
+    },
+    "t2": {
+      "name": "Thomas R.",
+      "role": "Développeur Fullstack",
+      "text": "Le contenu généré ressemble vraiment à MOI. Mes followers ne voient même pas la différence."
+    },
+    "t3": {
+      "name": "Sarah L.",
+      "role": "CTO, TechStartup",
+      "text": "On a doublé notre visibilité LinkedIn en 1 mois. Le build in public n'a jamais été aussi facile."
+    }
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "q1": {
+      "question": "L'IA génère-t-elle du contenu générique ?",
+      "answer": "Non. DevPulse apprend TON style de writing grâce à tes réponses à l'onboarding et à ton activité GitHub. Chaque post reflète ta voix, pas celle d'un robot."
+    },
+    "q2": {
+      "question": "Dois-je être développeur pour utiliser DevPulse ?",
+      "answer": "DevPulse est conçu pour les fondateurs et développeurs tech qui veulent construire en public. Si tu codes et que tu veux plus de visibilité, c'est pour toi."
+    },
+    "q3": {
+      "question": "Est-ce que je peux éditer les posts avant de publier ?",
+      "answer": "Bien sûr ! Les posts sont des suggestions. Tu peux les modifier, les copier, ou demander une nouvelle version à l'IA."
+    },
+    "q4": {
+      "question": "Combien de posts puis-je générer ?",
+      "answer": "Le plan gratuit te permet de générer 3 posts par jour. Le plan Pro offre une génération illimitée."
+    },
+    "q5": {
+      "question": "Quelles plateformes sont supportées ?",
+      "answer": "LinkedIn, Twitter/X, et dev.to pour l'instant. D'autres plateformes arrivent bientôt."
+    }
+  },
+  "cta": {
+    "title": "Prêt à construire en public ?",
+    "subtitle": "Rejoins les développeurs qui transforment leur code en contenu. Gratuit.",
+    "button": "Commence maintenant"
+  },
+  "footer": {
+    "product": "Produit",
+    "company": "Entreprise",
+    "legal": "Légal",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation",
+    "madeWith": "Fait avec ❤️ pour les builders"
+  },
+  "onboarding": {
+    "title": "On configure ton style",
+    "subtitle": "Réponds à ces questions pour que l'IA apprenne à écrire comme toi.",
+    "back": "Retour",
+    "next": "Suivant",
+    "finish": "Terminer & entraîner l'IA",
+    "training": "Entraînement en cours...",
+    "questions": {
+      "project_name": "Comment s'appelle ton projet / app ?",
+      "project_namePlaceholder": "ex: DevPulse, MonSaaS, CoolApp",
+      "project_desc": "Décris ton projet en 2-3 phrases. Il fait quoi ?",
+      "project_descPlaceholder": "ex: DevPulse est un SaaS qui transforme ton activité GitHub en contenu social media...",
+      "target_audience": "Qui est ton audience cible ?",
+      "target_audiencePlaceholder": "ex: Développeurs, indie hackers, fondateurs de startups...",
+      "tone": "Quel ton veux-tu pour tes posts ?",
+      "tonePlaceholder": "ex: Technique mais amical, décontracté, inspirant, éducatif...",
+      "favorite_posts": "Donne-moi 2-3 exemples de posts que tu as aimés. Qu'est-ce que tu aimais ?",
+      "favorite_postsPlaceholder": "ex: J'aimais ce post sur le build in public parce qu'il était honnête et brut...",
+      "goal": "Quel est ton objectif principal sur les réseaux sociaux ?",
+      "goalPlaceholder": "ex: Construire en public, attirer des utilisateurs, obtenir du feedback...",
+      "avoid": "Y a-t-il des mots, sujets ou styles à ÉVITER ?",
+      "avoidPlaceholder": "ex: Pas de langage hype, pas d'emojis, pas de clickbait...",
+      "github_username": "Quel est ton username GitHub ?",
+      "githubUsernamePlaceholder": "ex: mon-username"
+    }
+  },
+  "dashboard": {
+    "title": "DevPulse Dashboard",
+    "subtitle": "Ton contenu quotidien, prêt à publier.",
+    "generate": "Générer les posts d'aujourd'hui",
+    "generating": "Génération en cours...",
+    "noPosts": "Pas encore de posts. Connecte ton GitHub et génère ton premier lot !",
+    "copy": "Copier",
+    "posted": "Publié",
+    "markPosted": "Marquer comme publié"
+  }
+}

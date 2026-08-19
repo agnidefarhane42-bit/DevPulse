@@ -1,0 +1,153 @@
+{
+  "nav": {
+    "home": "Home",
+    "features": "Features",
+    "dashboard": "Dashboard",
+    "login": "Login",
+    "getStarted": "Get Started"
+  },
+  "hero": {
+    "badge": "Powered by Mistral AI",
+    "title1": "Your GitHub.",
+    "title2": "Social content.",
+    "title3": "Every day.",
+    "subtitle": "Connect your GitHub, train the AI with your style, and get daily posts ready to publish — based on what you actually build.",
+    "cta": "Start for free",
+    "ctaSecondary": "See the demo"
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "subtitle": "From your code to viral content in 3 simple steps.",
+    "step1": {
+      "title": "Connect GitHub",
+      "desc": "The agent reads your commits, PRs, issues and repos to understand what you're building."
+    },
+    "step2": {
+      "title": "Train your voice",
+      "desc": "Answer a few questions. The AI learns your tone, your style, and what you want to say."
+    },
+    "step3": {
+      "title": "Post every day",
+      "desc": "Get 3 to 5 ready-to-publish posts every morning on LinkedIn, Twitter or dev.to."
+    }
+  },
+  "features": {
+    "title": "Why DevPulse?",
+    "subtitle": "Built for developers who want to build in public without spending 3 hours a day.",
+    "f1": {
+      "title": "GitHub Reading",
+      "desc": "Automatic analysis of your commits, PRs, issues and recent activity."
+    },
+    "f2": {
+      "title": "AI that learns your style",
+      "desc": "The agent calibrates on YOUR tone — no generic or robotic content."
+    },
+    "f3": {
+      "title": "Daily posts",
+      "desc": "3-5 varied posts every morning: build in public, technical, engagement, opinion."
+    },
+    "f4": {
+      "title": "Multi-platform",
+      "desc": "LinkedIn, Twitter/X, dev.to — one tool for all your networks."
+    },
+    "f5": {
+      "title": "Analytics",
+      "desc": "Track your performance: which content type works best for you."
+    },
+    "f6": {
+      "title": "Open Source",
+      "desc": "Your content, your data. No lock-in, no surprises."
+    }
+  },
+  "testimonials": {
+    "title": "Builders trust us",
+    "subtitle": "Join developers who stopped stressing about their content.",
+    "t1": {
+      "name": "Amina K.",
+      "role": "Solo Founder",
+      "text": "I spent 2 hours every night writing posts. Now I receive them in the morning with my coffee. DevPulse changed my routine."
+    },
+    "t2": {
+      "name": "Thomas R.",
+      "role": "Fullstack Developer",
+      "text": "The generated content really sounds like ME. My followers can't even tell the difference."
+    },
+    "t3": {
+      "name": "Sarah L.",
+      "role": "CTO, TechStartup",
+      "text": "We doubled our LinkedIn visibility in 1 month. Building in public has never been this easy."
+    }
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "q1": {
+      "question": "Does the AI generate generic content?",
+      "answer": "No. DevPulse learns YOUR writing style through your onboarding answers and GitHub activity. Every post reflects your voice, not a robot's."
+    },
+    "q2": {
+      "question": "Do I need to be a developer to use DevPulse?",
+      "answer": "DevPulse is designed for tech founders and developers who want to build in public. If you code and want more visibility, it's for you."
+    },
+    "q3": {
+      "question": "Can I edit the posts before publishing?",
+      "answer": "Of course! Posts are suggestions. You can edit them, copy them, or ask the AI for a new version."
+    },
+    "q4": {
+      "question": "How many posts can I generate?",
+      "answer": "The free plan allows 3 posts per day. The Pro plan offers unlimited generation."
+    },
+    "q5": {
+      "question": "Which platforms are supported?",
+      "answer": "LinkedIn, Twitter/X, and dev.to for now. More platforms coming soon."
+    }
+  },
+  "cta": {
+    "title": "Ready to build in public?",
+    "subtitle": "Join developers who turn their code into content. Free.",
+    "button": "Start now"
+  },
+  "footer": {
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "madeWith": "Made with ❤️ for builders"
+  },
+  "onboarding": {
+    "title": "Set up your style",
+    "subtitle": "Answer these questions so the AI learns to write like you.",
+    "back": "Back",
+    "next": "Next",
+    "finish": "Finish & train AI",
+    "training": "Training AI...",
+    "questions": {
+      "project_name": "What's your project / app name?",
+      "project_namePlaceholder": "e.g. DevPulse, MySaaS, CoolApp",
+      "project_desc": "Describe your project in 2-3 sentences. What does it do?",
+      "project_descPlaceholder": "e.g. DevPulse is a SaaS that turns your GitHub activity into social media content...",
+      "target_audience": "Who is your target audience?",
+      "target_audiencePlaceholder": "e.g. Developers, indie hackers, startup founders...",
+      "tone": "What tone do you want for your posts?",
+      "tonePlaceholder": "e.g. Technical but friendly, casual, inspirational, educational...",
+      "favorite_posts": "Give me 2-3 examples of posts you liked. What did you like about them?",
+      "favorite_postsPlaceholder": "e.g. I liked this build in public post because it was honest and raw...",
+      "goal": "What's your main goal on social media?",
+      "goalPlaceholder": "e.g. Build in public, attract users, get feedback...",
+      "avoid": "Any words, topics, or styles to AVOID?",
+      "avoidPlaceholder": "e.g. No hype language, no emojis, no clickbait...",
+      "github_username": "What's your GitHub username?",
+      "githubUsernamePlaceholder": "e.g. my-username"
+    }
+  },
+  "dashboard": {
+    "title": "DevPulse Dashboard",
+    "subtitle": "Your daily content, ready to publish.",
+    "generate": "Generate today's posts",
+    "generating": "Generating...",
+    "noPosts": "No posts yet. Connect your GitHub and generate your first batch!",
+    "copy": "Copy",
+    "posted": "Posted",
+    "markPosted": "Mark as Posted"
+  }
+}
