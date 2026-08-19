@@ -1,12 +1,5 @@
 {
   "framework": "nextjs",
   "buildCommand": "npx prisma generate && npx next build",
-  "installCommand": "npm install",
-  "env": {
-    "DATABASE_URL": "@database-url",
-    "MISTRAL_API_KEY": "@mistral-api-key",
-    "GITHUB_USERNAME": "@github-username",
-    "NEXTAUTH_SECRET": "@nextauth-secret",
-    "NEXTAUTH_URL": "@nextauth-url"
-  }
+  "installCommand": "npm install"
 }
