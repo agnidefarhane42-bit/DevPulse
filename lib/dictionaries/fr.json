@@ -141,13 +141,32 @@
     }
   },
   "dashboard": {
-    "title": "DevPulse Dashboard",
-    "subtitle": "Ton contenu quotidien, prêt à publier.",
-    "generate": "Générer les posts d'aujourd'hui",
+    "greeting": "Bonjour",
+    "greetingSub": "Voici ton résumé du jour.",
+    "totalPosts": "posts générés",
+    "toPost": "à poster",
+    "streak": "jours",
+    "likes": "likes totaux",
+    "generateBig": "Générer les posts du jour",
     "generating": "Génération en cours...",
-    "noPosts": "Pas encore de posts. Connecte ton GitHub et génère ton premier lot !",
+    "lastGen": "Dernière génération",
+    "noPosts": "Pas encore de posts.",
+    "calendar": "Calendrier du mois",
+    "todayPosts": "Posts aujourd'hui",
+    "posted": "posté",
+    "generated": "généré",
+    "nothing": "rien",
+    "latestPosts": "Derniers posts générés",
+    "performance": "Performances",
+    "bestPost": "Meilleur post",
+    "noPostsYet": "Pas encore de posts. Génère ton premier lot !",
     "copy": "Copier",
-    "posted": "Publié",
-    "markPosted": "Marquer comme publié"
+    "copyOk": "Copié !",
+    "markPosted": "Marquer comme publié",
+    "settings": "Paramètres",
+    "myVoice": "Ma voix",
+    "github": "GitHub",
+    "connected": "connecté",
+    "language": "Langue"
   }
 }
